@@ -1,0 +1,29 @@
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+.tab-active {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(29, 78, 216, 0.25);
+}
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+}
+button:focus-visible, input:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 2px;
+}
+@media print {
+  .no-print { display: none !important; }
+  body { background: #ffffff !important; }
+  .tab-page { display: none !important; }
+  #page-hasil { display: block !important; }
+  .print-shadow-none { box-shadow: none !important; border: 1px solid #cbd5e1 !important; }
+}
